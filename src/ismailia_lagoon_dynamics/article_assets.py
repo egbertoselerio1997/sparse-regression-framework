@@ -148,24 +148,24 @@ def conceptual_framework(path):
                                     facecolor=face, edgecolor=color, linewidth=1.2))
         ax.text(x+.18, y+height-.23, title, color=color, weight="bold", va="top", fontsize=11)
         for n, line in enumerate(lines):
-            ax.text(x+.18, y+height-.74-.42*n, line, va="top", fontsize=9.6)
+            ax.text(x+.18, y+height-.62-.37*n, line, va="top", fontsize=9.0)
 
     def arrow(x, y, end_x, end_y):
         ax.annotate("", xy=(end_x, end_y), xytext=(x, y),
                     arrowprops=dict(arrowstyle="-|>", color=INK, linewidth=1.25))
 
     panel(.1, 4.95, 4.65, 1.9, BLUE, "#edf6f8", "Which inlet water is arriving?",
-          ["Flow and travel volumes determine hydraulic age.",
-           r"Average log inlet concentrations at two scenario",
-           r"ages and their neighbours to obtain $A_{st}$."])
+          ["Flow converts travel volume to hydraulic age.",
+           r"Average inlet log concentrations around",
+           r"two plausible ages to obtain $A_{st}$."])
     panel(5.23, 4.95, 4.65, 1.9, ORANGE, "#fff4e9", "Which assays have returned?",
-          [r"Keep samples collected by $t-d_j$ for analyte $j$.",
-           "Weight older samples less and attenuate stale",
-           "reports relative to the scheduled return date."])
+          [r"Use samples collected by $t-d_j$.",
+           "Weight by age. Attenuate stale results",
+           "relative to the expected return date."])
     panel(.1, 2.95, 4.65, 1.32, BLUE, "#edf6f8", r"Inlet predictors  $\mathbf{x}_{st}$",
           ["Arrivals, inlet changes, flow and season", "plus temperature where measured."])
     panel(5.23, 2.95, 4.65, 1.32, ORANGE, "#fff4e9", r"Local assay predictors  $P,\ D$",
-          ["Recent level and latest departure from that level", "for both BOD and solids at the same location."])
+          ["Recent level and latest departure", "for BOD and solids at this location."])
     for x in (2.43, 7.55):
         arrow(x, 4.86, x, 4.34)
         arrow(x, 2.87, x, 2.29)
