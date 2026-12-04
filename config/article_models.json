@@ -1,0 +1,132 @@
+{
+  "proposed": "hydraulic_ratio",
+  "development_challenger": "catboost",
+  "settings": {
+    "catboost": {
+      "depth": 3,
+      "expanded": true,
+      "rounds": 150
+    },
+    "independent": {
+      "contrast_weight": 0,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "disagreement": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "joint": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "two": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "midpoint": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "same_day": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "one": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "xgboost": {
+      "depth": 3,
+      "expanded": true,
+      "rounds": 150
+    },
+    "calendar": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "current": {
+      "contrast_weight": 0.1,
+      "hinges": false,
+      "penalty": 0.02
+    },
+    "seasonal": {},
+    "tabicl": {},
+    "additive": {
+      "alpha": 10
+    },
+    "lightgbm": {
+      "expanded": true,
+      "depth": 3,
+      "rounds": 150
+    },
+    "extra_trees": {
+      "expanded": true,
+      "leaf": 30
+    },
+    "elastic_net": {
+      "expanded": true,
+      "alpha": 0.1
+    }
+  },
+  "seven_models": {
+    "hydraulic_ratio": {
+      "common_window": false,
+      "anchored": true,
+      "contrast_weight": 0.1
+    },
+    "ratio_independent": {
+      "common_window": false,
+      "anchored": true,
+      "contrast_weight": 0.0
+    },
+    "routed_zero_independent": {
+      "common_window": false,
+      "anchored": false,
+      "contrast_weight": 0.0
+    },
+    "routed_zero_coupled": {
+      "common_window": false,
+      "anchored": false,
+      "contrast_weight": 0.1
+    },
+    "common_window": {
+      "common_window": true,
+      "anchored": false,
+      "contrast_weight": 0.0
+    }
+  },
+  "development_scores": {
+    "catboost": 0.5725975770758889,
+    "independent": 0.5862349210346043,
+    "disagreement": 0.5862349210346045,
+    "joint": 0.5883411898007136,
+    "two": 0.5886916216010285,
+    "midpoint": 0.5890823150295972,
+    "same_day": 0.5890960614895466,
+    "one": 0.5898477347036524,
+    "xgboost": 0.5899062061953504,
+    "calendar": 0.5905390281934739,
+    "current": 0.5930554801769048,
+    "seasonal": 0.6206144676184215,
+    "tabicl": 0.631002725385756,
+    "additive": 0.6967173174346384,
+    "lightgbm": 0.5884629205777228,
+    "extra_trees": 0.5885574640698858,
+    "elastic_net": 0.5851817916762954
+  },
+  "block_lengths": [
+    14,
+    30,
+    60
+  ],
+  "source_sha256": "4bffb4eff5377fddaa261dc6946c9bcccef85d73034ff2231c507246db83a66e",
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+}

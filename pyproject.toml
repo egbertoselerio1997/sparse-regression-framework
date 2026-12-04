@@ -1,0 +1,27 @@
+[project]
+name = "ismailia-lagoon-dynamics"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "xgboost==3.4.1",
+    "lightgbm==4.7.0",
+    "catboost==1.2.10",
+    "torch==2.14.1",
+    "tabicl==2.2.0",
+    "psutil>=7,<8",
+    "threadpoolctl==3.7.0",
+]
+
+[tool.uv]
+package = true
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[build-system]
+requires = ["setuptools==84.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
